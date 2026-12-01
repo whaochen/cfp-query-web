@@ -1,21 +1,21 @@
 {
-  "last_checked_at": "2026-11-23T17:55:16+08:00",
+  "last_checked_at": "2026-12-01T09:16:18+08:00",
   "datasets": {
     "CFP_P_02": {
       "title": "碳足跡排放係數",
       "source_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_02",
       "file": "cfp_factors.json",
       "total_count": 1188,
-      "last_synced_at": "2026-11-23T17:55:16+08:00",
-      "sha256": "8f30d01c1a9c47b257c200d4d86fe5976fb99b6692b9b632aaa7097e139b2a3c"
+      "last_synced_at": "2026-12-01T09:16:18+08:00",
+      "sha256": "6eaf4e0f485ae80ee27ee05f7a9f7397c7f76123dd4fb370672d8b7d0c0b3601"
     },
     "CFP_P_01": {
       "title": "台灣產品碳足跡資訊",
       "source_url": "https://data.moenv.gov.tw/dataset/detail/CFP_P_01",
       "file": "cfp_products.json",
-      "total_count": 953,
-      "last_synced_at": "2026-11-23T17:55:16+08:00",
-      "sha256": "ca11405b5becc8230d57affadbe9944df83d69951af50c67bd5f312c200ce5da"
+      "total_count": 2206,
+      "last_synced_at": "2026-12-01T09:16:18+08:00",
+      "sha256": "7546caff440d51a6d19cb767aafb6be582bb350d122df4c58ddc1a7e5ba7bd30"
     }
   }
 }

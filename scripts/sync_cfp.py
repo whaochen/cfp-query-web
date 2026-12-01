@@ -246,6 +246,75 @@ def compute_diff(
     }
 
 
+def merge_existing_factors(
+    old_items: list[dict[str, Any]],
+    new_items: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """保留既有 CFP_P_02 係數之分類欄位（major_category / category / sub_category）。"""
+    category_keys = ("major_category", "category", "sub_category")
+    by_id: dict[str, dict[str, Any]] = {item["id"]: item for item in old_items if item.get("id")}
+    by_sig: dict[tuple[str, str, str, str], dict[str, Any]] = {}
+    for item in old_items:
+        sig = (
+            item.get("name", ""),
+            item.get("unit", ""),
+            item.get("department", ""),
+            item.get("announcement_year", ""),
+        )
+        if any(item.get(k) for k in category_keys):
+            by_sig.setdefault(sig, item)
+
+    merged: list[dict[str, Any]] = []
+    for item in new_items:
+        sig = (
+            item.get("name", ""),
+            item.get("unit", ""),
+            item.get("department", ""),
+            item.get("announcement_year", ""),
+        )
+        prev = by_id.get(item["id"]) or by_sig.get(sig)
+        if prev:
+            updated = dict(item)
+            for key in category_keys:
+                if key in prev and prev[key] is not None:
+                    updated[key] = prev[key]
+            merged.append(updated)
+        else:
+            merged.append(item)
+    return merged
+
+
+def merge_existing_products(
+    old_items: list[dict[str, Any]],
+    new_items: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """保留既有 CFP_P_01 歷史產品與擴充欄位（只新增與更新，不刪除既有項目）。"""
+    merged_map: dict[str, dict[str, Any]] = {item["id"]: dict(item) for item in old_items if item.get("id")}
+    sig_to_id: dict[tuple[str, str], str] = {}
+    for item in old_items:
+        sig = (item.get("cfpl_code", ""), item.get("product_name", ""))
+        if sig[0] or sig[1]:
+            sig_to_id.setdefault(sig, item["id"])
+
+    for item in new_items:
+        sig = (item.get("cfpl_code", ""), item.get("product_name", ""))
+        existing_id = item["id"] if item["id"] in merged_map else sig_to_id.get(sig)
+        if existing_id and existing_id in merged_map:
+            prev = dict(merged_map[existing_id])
+            for k, v in item.items():
+                if k == "id":
+                    continue
+                if v not in (None, ""):
+                    prev[k] = v
+            merged_map[existing_id] = prev
+        else:
+            merged_map[item["id"]] = dict(item)
+            if sig[0] or sig[1]:
+                sig_to_id[sig] = item["id"]
+
+    return list(merged_map.values())
+
+
 def sync_dataset(
     dataset_id: str,
     api_key: str,
@@ -263,7 +332,6 @@ def sync_dataset(
         dedup_map[item["id"]] = item
 
     normalized = list(dedup_map.values())
-    normalized.sort(key=sort_key)
 
     if total_reported is not None and len(normalized) != total_reported:
         print(
@@ -271,11 +339,18 @@ def sync_dataset(
             file=sys.stderr,
         )
 
+    old_items = load_json(output_path, [])
+    if dataset_id == "CFP_P_02" and old_items:
+        normalized = merge_existing_factors(old_items, normalized)
+    elif dataset_id == "CFP_P_01" and old_items:
+        normalized = merge_existing_products(old_items, normalized)
+
+    normalized.sort(key=sort_key)
+
     data_hash = hashlib.sha256(
         json.dumps(normalized, ensure_ascii=False, sort_keys=True).encode("utf-8")
     ).hexdigest()
 
-    old_items = load_json(output_path, [])
     if old_items == normalized:
         return False, len(normalized), {
             "added_count": 0,
