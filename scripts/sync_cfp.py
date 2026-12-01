@@ -14,6 +14,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -23,6 +24,8 @@ from typing import Any, Callable
 
 API_BASE = "https://data.moenv.gov.tw/api/v2"
 PAGE_LIMIT = 1000
+MAX_RETRIES = 3
+RETRY_DELAY_SECONDS = 5
 TZ_TAIPEI = timezone(timedelta(hours=8))
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -85,7 +88,7 @@ def make_id(*parts: str) -> str:
 def normalize_factor(raw: dict[str, Any]) -> dict[str, Any]:
     """正規化 CFP_P_02（碳足跡排放係數）。"""
     name = get_field(raw, "name", "Name")
-    coe_str = get_field(raw, "coe", "Coe")
+    coe_str = get_field(raw, "coe_value", "Coe_value", "coe", "Coe")
     unit = get_field(raw, "unit", "Unit")
     department = get_field(raw, "departmentname", "DepartmentName")
     year = get_field(raw, "announcementyear", "AnnouncementYear")
@@ -154,14 +157,32 @@ def fetch_all_records(dataset_id: str, api_key: str) -> tuple[list[dict[str, Any
             url,
             headers={"User-Agent": "MOENV-CFP-Sync/2.1", "Accept": "application/json"},
         )
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                payload = json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as exc:
-            body = exc.read().decode("utf-8", errors="replace")
-            raise RuntimeError(f"[{dataset_id}] API HTTP {exc.code}: {body[:300]}") from exc
-        except urllib.error.URLError as exc:
-            raise RuntimeError(f"[{dataset_id}] API 連線失敗: {exc.reason}") from exc
+        payload: Any = None
+        last_exc: Exception | None = None
+        for attempt in range(MAX_RETRIES + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    payload = json.loads(resp.read().decode("utf-8"))
+                last_exc = None
+                break
+            except urllib.error.HTTPError as exc:
+                body = exc.read().decode("utf-8", errors="replace")
+                last_exc = RuntimeError(f"[{dataset_id}] API HTTP {exc.code}: {body[:300]}")
+                if exc.code not in (429, 500, 502, 503, 504):
+                    raise last_exc from exc
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+                reason = getattr(exc, "reason", exc)
+                last_exc = RuntimeError(f"[{dataset_id}] API 連線失敗: {reason}")
+
+            if attempt < MAX_RETRIES:
+                print(
+                    f"警告：[{dataset_id}] offset={offset} 請求失敗，{RETRY_DELAY_SECONDS} 秒後重試（第 {attempt + 1}/{MAX_RETRIES} 次）...",
+                    file=sys.stderr,
+                )
+                time.sleep(RETRY_DELAY_SECONDS)
+
+        if last_exc is not None:
+            raise last_exc
 
         if isinstance(payload, dict) and "total" in payload:
             try:
@@ -273,10 +294,27 @@ def sync_dataset(
     return True, len(normalized), diff, data_hash
 
 
+def load_dotenv(env_path: Path) -> None:
+    """啟動時自動讀取專案根目錄 .env 內的環境變數（不覆蓋已存在之系統環境變數）。"""
+    if not env_path.is_file():
+        return
+    with env_path.open("r", encoding="utf-8") as f:
+        for raw_line in f:
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, value = line.split("=", 1)
+            key = key.strip()
+            value = value.strip().strip('"').strip("'")
+            if key and not os.environ.get(key):
+                os.environ[key] = value
+
+
 def main() -> int:
+    load_dotenv(ROOT_DIR / ".env")
     api_key = os.environ.get("MOENV_API_KEY", "").strip()
-    if not api_key:
-        print("錯誤：請設定環境變數 MOENV_API_KEY", file=sys.stderr)
+    if not api_key or api_key == "請填入您的金鑰":
+        print("錯誤：請於環境變數或 .env 設定有效的 MOENV_API_KEY", file=sys.stderr)
         return 1
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)

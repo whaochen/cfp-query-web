@@ -1,54 +1,38 @@
-name: Sync MOENV CFP Datasets (CFP_P_01 & CFP_P_02)
+name: Notify MOENV CFP Data Update
 
 on:
-  schedule:
-    # 每週一台北時間 10:00 (UTC 02:00) 自動檢查更新
-    - cron: "0 2 * * 1"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/changelog.json"
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   issues: write
 
 jobs:
-  sync:
+  notify:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-
-      - name: Fetch and diff CFP_P_02 & CFP_P_01 datasets
-        env:
-          MOENV_API_KEY: ${{ secrets.MOENV_API_KEY }}
-        run: python scripts/sync_cfp.py
-
-      - name: Commit and push if data changed
-        id: commit
-        run: |
-          if [ -n "$(git status --porcelain data/)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/
-            git commit -m "chore(data): sync MOENV CFP_P_01 & CFP_P_02 datasets"
-            git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "changed=false" >> "$GITHUB_OUTPUT"
-            echo "No changes in data/."
-          fi
-
-      - name: Notify via GitHub Issue when data changed
-        if: steps.commit.outputs.changed == 'true'
+      - name: Notify via GitHub Issue from data/changelog.json
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
+            if (!fs.existsSync('data/changelog.json')) {
+              console.log('data/changelog.json not found, skipping notification.');
+              return;
+            }
             const changelog = JSON.parse(fs.readFileSync('data/changelog.json', 'utf8'));
+            if (!Array.isArray(changelog) || changelog.length === 0) {
+              console.log('data/changelog.json is empty, skipping notification.');
+              return;
+            }
             const latest = changelog[0];
             const dateStr = (latest.synced_at || new Date().toISOString()).slice(0, 10);
 
@@ -64,7 +48,7 @@ jobs:
             };
 
             const body = [
-              `環境部開放資料已偵測到更新，並自動推送至 \`main\` 分支（同步時間：\`${latest.synced_at}\`）。`,
+              `環境部開放資料已於本機同步更新，並推送至 \`main\` 分支（同步時間：\`${latest.synced_at}\`）。`,
               '',
               formatSection('CFP_P_02 碳足跡排放係數', latest.CFP_P_02),
               formatSection('CFP_P_01 台灣產品碳足跡資訊', latest.CFP_P_01),
