@@ -14,6 +14,21 @@
     "sub_category": "其他 / 拖鞋"
   },
   {
+    "id": "ed63ac33d262",
+    "name": "交流充電樁（7kW、220VAC＠32A）",
+    "coe": "90.25",
+    "coe_num": 90.25,
+    "unit": "組",
+    "department": "經濟部標準檢驗局",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1、4.3",
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "電機＆電子",
+    "sub_category": "裝置 / 交流充電樁",
+    "source": "cfp_web"
+  },
+  {
     "id": "728525da3c58",
     "name": "再生料-廢輪胎-橡膠片",
     "coe": "0.0455",
@@ -92,7 +107,10 @@
     "department": "農業部",
     "announcement_year": "2026",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 水果類"
   },
   {
     "id": "64ce66599d18",
@@ -109,6 +127,96 @@
     "sub_category": "家庭用紙 / 衛生紙"
   },
   {
+    "id": "dad099520e7f",
+    "name": "天然氣(1) (於固定源使用，2024)",
+    "coe": "2.421",
+    "coe_num": 2.421,
+    "unit": "立方公尺(m3)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 天然氣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "c26d9b3efc6a",
+    "name": "天然氣(1) (未燃燒，2024)",
+    "coe": "0.5146",
+    "coe_num": 0.5146,
+    "unit": "立方公尺(m3)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 天然氣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "e760c36d1c3e",
+    "name": "天然氣(2) (於固定源使用，2024)",
+    "coe": "2.588",
+    "coe_num": 2.588,
+    "unit": "立方公尺(m3)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 天然氣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "8e03e0f0ea13",
+    "name": "天然氣(2) (未燃燒，2024)",
+    "coe": "0.5299",
+    "coe_num": 0.5299,
+    "unit": "立方公尺(m3)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 天然氣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "10acfa4363b9",
+    "name": "太陽光電模組用玻璃",
+    "coe": "1.216",
+    "coe_num": 1.216,
+    "unit": "公斤(kg)",
+    "department": "經濟部標準檢驗局",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1、4.3",
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "電機＆電子",
+    "sub_category": "組件 / 太陽光電",
+    "source": "cfp_web"
+  },
+  {
+    "id": "4b37e875c9fd",
+    "name": "太陽光電模組用鋁框",
+    "coe": "4.991",
+    "coe_num": 4.991,
+    "unit": "公斤(kg)",
+    "department": "經濟部標準檢驗局",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1、4.3",
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "電機＆電子",
+    "sub_category": "組件 / 太陽光電",
+    "source": "cfp_web"
+  },
+  {
     "id": "9ba28dbde533",
     "name": "抽取式衛生紙",
     "coe": "0.003342",
@@ -121,6 +229,126 @@
     "major_category": "材料類",
     "category": "紙",
     "sub_category": "家庭用紙 / 衛生紙"
+  },
+  {
+    "id": "9f156ffa5251",
+    "name": "旅館住宿服務（僅提供住宿服務）",
+    "coe": "12.89",
+    "coe_num": 12.89,
+    "unit": "平均每人次-每晚",
+    "department": "交通部觀光署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1",
+    "scope3_ghg": "類別 1",
+    "major_category": "其他",
+    "category": "其他",
+    "sub_category": "服務 / 住宿服務",
+    "source": "cfp_web"
+  },
+  {
+    "id": "12725d008496",
+    "name": "旅館住宿服務（含泳池或溫泉、三溫暖等服務設施）",
+    "coe": "32.34",
+    "coe_num": 32.34,
+    "unit": "平均每人次-每晚",
+    "department": "交通部觀光署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1",
+    "scope3_ghg": "類別1",
+    "major_category": "其他",
+    "category": "其他",
+    "sub_category": "服務 / 住宿服務",
+    "source": "cfp_web"
+  },
+  {
+    "id": "f55011382f15",
+    "name": "柴油(於公路運輸移動源使用，2024)",
+    "coe": "3.393",
+    "coe_num": 3.393,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "7c2ef262a075",
+    "name": "柴油(於固定源使用，2024)",
+    "coe": "3.359",
+    "coe_num": 3.359,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "f1c8c775da52",
+    "name": "柴油(於捕撈移動源使用，2024)",
+    "coe": "3.366",
+    "coe_num": 3.366,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "0c33d64b4e9a",
+    "name": "柴油(於水路運輸移動源使用，2024)",
+    "coe": "3.377",
+    "coe_num": 3.377,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "c60f73d551ae",
+    "name": "柴油(於鐵路運輸與非道路運輸移動源使用，2024)",
+    "coe": "3.637",
+    "coe_num": 3.637,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "c92eafb3419d",
+    "name": "柴油(未燃燒，2024)",
+    "coe": "0.6688",
+    "coe_num": 0.6688,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 柴油",
+    "source": "cfp_web"
   },
   {
     "id": "b5ba7a3c9c1e",
@@ -165,6 +393,36 @@
     "sub_category": "盥洗用品 / 洗髮劑(精、乳)"
   },
   {
+    "id": "3085164124ef",
+    "name": "液化石油氣(於固定源使用，2024)",
+    "coe": "1.975",
+    "coe_num": 1.975,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 液化石油氣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "a3ac0be70700",
+    "name": "液化石油氣(未燃燒，2024)",
+    "coe": "0.3997",
+    "coe_num": 0.3997,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "氣 / 液化石油氣",
+    "source": "cfp_web"
+  },
+  {
     "id": "f166619c9094",
     "name": "滾筒轉爐石骨材",
     "coe": "5.15",
@@ -177,6 +435,21 @@
     "major_category": "服務類",
     "category": "廢棄物回收處理服務",
     "sub_category": "爐石 / 滾筒轉爐石骨材"
+  },
+  {
+    "id": "89ba94130e53",
+    "name": "潤滑油(未燃燒，2024)",
+    "coe": "1.054",
+    "coe_num": 1.054,
+    "unit": "公斤(kg)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 潤滑油",
+    "source": "cfp_web"
   },
   {
     "id": "217860a72bd7",
@@ -205,6 +478,66 @@
     "major_category": "食品類",
     "category": "蔬果類及其加工品",
     "sub_category": "茶葉"
+  },
+  {
+    "id": "bde90b6d0911",
+    "name": "煤油(未燃燒，2024)",
+    "coe": "0.3321",
+    "coe_num": 0.3321,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 煤油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "d3cc65fb2bd8",
+    "name": "煤油使用(2024)",
+    "coe": "2.9",
+    "coe_num": 2.9,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 煤油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "0614859a2e4b",
+    "name": "燃料油使用(蒸餘油/重油使用，2024)",
+    "coe": "3.747",
+    "coe_num": 3.747,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 重油(燃料油)",
+    "source": "cfp_web"
+  },
+  {
+    "id": "065c847f1cfb",
+    "name": "燃料油未燃燒(蒸餘油/重油未燃燒，2024)",
+    "coe": "0.7172",
+    "coe_num": 0.7172,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 重油(燃料油)",
+    "source": "cfp_web"
   },
   {
     "id": "7d9a8c1236fa",
@@ -291,6 +624,51 @@
     "sub_category": "其他調味品 / 蜂蜜"
   },
   {
+    "id": "36b883f0577d",
+    "name": "車用汽油(於固定源使用，2024)",
+    "coe": "2.785",
+    "coe_num": 2.785,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 汽油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "b1c4032fba8a",
+    "name": "車用汽油(於移動源使用，2024)",
+    "coe": "2.835",
+    "coe_num": 2.835,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 汽油",
+    "source": "cfp_web"
+  },
+  {
+    "id": "8a7f7e7983dd",
+    "name": "車用汽油（未燃燒，2024）",
+    "coe": "0.5697",
+    "coe_num": 0.5697,
+    "unit": "公升(L)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "油 / 汽油",
+    "source": "cfp_web"
+  },
+  {
     "id": "8e3231c31525",
     "name": "轉爐石細料",
     "coe": "5.3",
@@ -303,6 +681,81 @@
     "major_category": "服務類",
     "category": "廢棄物回收處理服務",
     "sub_category": "爐石 / 轉爐石細料"
+  },
+  {
+    "id": "b941ed22ff17",
+    "name": "鋁擠製品",
+    "coe": "4.687",
+    "coe_num": 4.687,
+    "unit": "公斤(kg)",
+    "department": "經濟部標準檢驗局",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.1、4.3",
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "金屬製品 / 鋁擠製品",
+    "source": "cfp_web"
+  },
+  {
+    "id": "87c9e7407af8",
+    "name": "電力碳足跡(2023)",
+    "coe": "0.6017",
+    "coe_num": 0.6017,
+    "unit": "度(kWh)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "電 / 電力-臺灣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "576cef105aa8",
+    "name": "電力碳足跡(2024)",
+    "coe": "0.5719",
+    "coe_num": 0.5719,
+    "unit": "度(kWh)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2、4.5、5.1、5.2",
+    "scope3_ghg": "類別3、8、10、11、13",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "電 / 電力-臺灣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "3fde0f2e05be",
+    "name": "電力間接碳足跡(2023)",
+    "coe": "0.1077",
+    "coe_num": 0.1077,
+    "unit": "度(kWh)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "電 / 電力-臺灣",
+    "source": "cfp_web"
+  },
+  {
+    "id": "da866c23663a",
+    "name": "電力間接碳足跡(2024)",
+    "coe": "0.09789",
+    "coe_num": 0.09789,
+    "unit": "度(kWh)",
+    "department": "環境部氣候變遷署",
+    "announcement_year": "2026",
+    "scope3_iso": "類別4.2",
+    "scope3_ghg": "類別3",
+    "major_category": "能源類",
+    "category": "能資源",
+    "sub_category": "電 / 電力-臺灣",
+    "source": "cfp_web"
   },
   {
     "id": "f2339550860a",
@@ -383,7 +836,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "不銹鋼 / 鋼胚"
   },
   {
     "id": "f353e3e081d4",
@@ -422,7 +878,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "合金鋼 / 鋼胚"
   },
   {
     "id": "5a980588e11c",
@@ -433,7 +892,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "合金鋼 / 鋼胚"
   },
   {
     "id": "1597a1f59fe3",
@@ -444,7 +906,10 @@
     "department": "盟鑫工業股份有限公司",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "建材",
+    "sub_category": "塑膠製品 / 地工砂腸袋"
   },
   {
     "id": "947edd97f9c4",
@@ -511,7 +976,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "文化用紙 / 印刷書寫用紙"
   },
   {
     "id": "d34e3d2311b6",
@@ -676,7 +1144,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "紙漿 / 再生/回收紙漿"
   },
   {
     "id": "02bc4a0982c1",
@@ -953,7 +1424,10 @@
     "department": "環境部氣候變遷署",
     "announcement_year": "2025",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "紙漿 / 再生/回收紙漿"
   },
   {
     "id": "6a4805f25ec8",
@@ -1076,7 +1550,10 @@
     "department": "環境部",
     "announcement_year": "2023",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 塑膠膜"
   },
   {
     "id": "b7c4ea57fb0c",
@@ -1731,7 +2208,10 @@
     "department": "環境部",
     "announcement_year": "2022",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 塑膠膜"
   },
   {
     "id": "839e1cb3ea79",
@@ -1742,7 +2222,10 @@
     "department": "環境部",
     "announcement_year": "2022",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 塑膠膜"
   },
   {
     "id": "736fd3a5324a",
@@ -1963,7 +2446,10 @@
     "department": "環境部",
     "announcement_year": "2022",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "3b20d4258c42",
@@ -2072,7 +2558,10 @@
     "department": "中聯資源股份有限公司",
     "announcement_year": "2022",
     "scope3_iso": "類別4.4、5.3",
-    "scope3_ghg": "類別5、10、12"
+    "scope3_ghg": "類別5、10、12",
+    "major_category": "服務類",
+    "category": "廢棄物處理服務",
+    "sub_category": "一般廢棄物清除處理 / 廢棄物物化處理"
   },
   {
     "id": "0fc15a839928",
@@ -3077,7 +3566,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "8834f99f862e",
@@ -3088,7 +3580,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "7ef4a18c8431",
@@ -3099,7 +3594,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "7549807989ac",
@@ -3110,7 +3608,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "67e5970c06fd",
@@ -3135,7 +3636,10 @@
     "department": "玉山商業銀行股份有限公司",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "其他",
+    "category": "其他",
+    "sub_category": "其他製品 / 信用卡"
   },
   {
     "id": "73aefad95ba1",
@@ -3566,7 +4070,10 @@
     "department": "環境部",
     "announcement_year": "2020",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "水產品及其加工品",
+    "sub_category": "水產品加工類 / 海苔"
   },
   {
     "id": "3516c953c865",
@@ -4551,7 +5058,10 @@
     "department": "環境部",
     "announcement_year": "2019",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "玻璃",
+    "sub_category": "平板玻璃 / 強化玻璃"
   },
   {
     "id": "24a59d02cffe",
@@ -4867,7 +5377,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2019",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 瑪琪琳"
   },
   {
     "id": "8b9763852155",
@@ -5144,7 +5657,10 @@
     "department": "社團法人臺灣環境管理協會",
     "announcement_year": "2019",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "調味醬 / 芝麻醬"
   },
   {
     "id": "93b218340747",
@@ -5169,7 +5685,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2019",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "醬油 / 蔭油膏"
   },
   {
     "id": "5bbc2b83b869",
@@ -5180,7 +5699,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2019",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "醬油 / 蔭豆豉"
   },
   {
     "id": "1d95d4424b27",
@@ -5499,7 +6021,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "556a41fba898",
@@ -5524,7 +6049,10 @@
     "department": "環境部",
     "announcement_year": "2018",
     "scope3_iso": "類別4.4、5.3",
-    "scope3_ghg": "類別5、10、12"
+    "scope3_ghg": "類別5、10、12",
+    "major_category": "服務類",
+    "category": "運輸服務",
+    "sub_category": "公路運輸 / 垃圾清運服務"
   },
   {
     "id": "4c52cb96a324",
@@ -5675,7 +6203,10 @@
     "department": "中華紙漿股份有限公司花蓮廠",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "文化用紙 / 印刷書寫用紙"
   },
   {
     "id": "edc774129f5d",
@@ -6092,7 +6623,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "67a6b6994f87",
@@ -6243,7 +6777,10 @@
     "department": "台南市環境保護局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 根莖葉類"
   },
   {
     "id": "ba853f0732fa",
@@ -6436,7 +6973,10 @@
     "department": "台南市環境保護局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 根莖葉類"
   },
   {
     "id": "ab4a35a77726",
@@ -6447,7 +6987,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "802f826441dd",
@@ -6528,7 +7071,10 @@
     "department": "衛生福利部食品藥物管理署、統清股份有限公司台南廠",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "動物性食用油 / 牛油"
   },
   {
     "id": "bc7330dd27a3",
@@ -6539,7 +7085,10 @@
     "department": "衛生福利部食品藥物管理署、統清股份有限公司台南廠",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "動物性食用油 / 豬油"
   },
   {
     "id": "7853c375d9e3",
@@ -6634,7 +7183,10 @@
     "department": "環境部",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 合成皮"
   },
   {
     "id": "20ebb5bbf5d1",
@@ -6645,7 +7197,10 @@
     "department": "環境部",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 合成皮"
   },
   {
     "id": "103472b57322",
@@ -6656,7 +7211,10 @@
     "department": "環境部",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 合成皮"
   },
   {
     "id": "3af5c3344ea7",
@@ -6681,7 +7239,10 @@
     "department": "衛生福利部食品藥物管理署、福壽實業股份有限公司台中港廠",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 花生油"
   },
   {
     "id": "011bc3cc97ee",
@@ -6692,7 +7253,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "c09b8eb34769",
@@ -6829,7 +7393,10 @@
     "department": "環境部",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "文化用紙 / 道林紙"
   },
   {
     "id": "7e430f32bccd",
@@ -6952,7 +7519,10 @@
     "department": "馬祖酒廠實業股份有限公司南竿廠",
     "announcement_year": "2018",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 高粱酒"
   },
   {
     "id": "0a58015dd9e3",
@@ -7257,7 +7827,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酸類"
   },
   {
     "id": "778ec988deb5",
@@ -7282,7 +7855,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酸酐"
   },
   {
     "id": "f35228316763",
@@ -7671,7 +8247,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "染顏料",
+    "sub_category": "染顏料 / 反應性染料"
   },
   {
     "id": "07a703826c4d",
@@ -7682,7 +8261,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "染顏料",
+    "sub_category": "染顏料 / 反應性染料"
   },
   {
     "id": "032712affe7e",
@@ -7693,7 +8275,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "3c0e0ab5051e",
@@ -7704,7 +8289,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "af82b3f348be",
@@ -7715,7 +8303,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "95062f1436dc",
@@ -8297,7 +8888,10 @@
     "department": "宜蘭縣政府環境保護局",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 葉菜類"
   },
   {
     "id": "00ed86dc07fa",
@@ -8588,7 +9182,10 @@
     "department": "宜蘭縣政府環境保護局",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 水果類"
   },
   {
     "id": "086a99e0deb6",
@@ -9248,7 +9845,10 @@
     "department": "環境部、福壽實業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 芝麻油"
   },
   {
     "id": "b7496d9da7db",
@@ -9259,7 +9859,10 @@
     "department": "環境部、福壽實業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 芝麻油"
   },
   {
     "id": "ff0471d17eca",
@@ -9270,7 +9873,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "727cfc563161",
@@ -9281,7 +9887,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "49e220c219af",
@@ -9292,7 +9901,10 @@
     "department": "臺灣永光化學工業股份有限公司",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "579f5ef81135",
@@ -9345,7 +9957,10 @@
     "department": "環境部",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 葵花油"
   },
   {
     "id": "35bc9ad8c9d7",
@@ -9496,7 +10111,10 @@
     "department": "環境部",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學肥料 ＆ 農藥",
+    "sub_category": "單一肥料 / 磷肥"
   },
   {
     "id": "a019b9f0c53f",
@@ -9815,7 +10433,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "水產品及其加工品",
+    "sub_category": "水產品加工類 / 柴魚花"
   },
   {
     "id": "1c18733e86be",
@@ -9826,7 +10447,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2017",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "水產品及其加工品",
+    "sub_category": "水產品加工類 / 柴魚花"
   },
   {
     "id": "62dc549ba3c3",
@@ -9907,7 +10531,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "711664fbf33c",
@@ -9918,7 +10545,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "1cd63b1a1d10",
@@ -9929,7 +10559,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "28bd87b6abe5",
@@ -9940,7 +10573,10 @@
     "department": "地球綜合工業股份有限公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塑膠製品",
+    "sub_category": "塑膠製品 / 膠布/帶"
   },
   {
     "id": "f9bfb5cac74e",
@@ -10007,7 +10643,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酮類"
   },
   {
     "id": "7a8f500f4cb7",
@@ -10018,7 +10657,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "eb1f7bbf3099",
@@ -10057,7 +10699,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酸類"
   },
   {
     "id": "c4519c0c8ea5",
@@ -10068,7 +10713,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酸類"
   },
   {
     "id": "e43ed886a8fe",
@@ -10359,7 +11007,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "24029a7ce727",
@@ -10370,7 +11021,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "e015264c52a7",
@@ -10395,7 +11049,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "e5833380b3dd",
@@ -10602,7 +11259,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "27282a81ac44",
@@ -10613,7 +11273,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "塗料",
+    "sub_category": "以丙烯酸或乙烯基聚合物為基料 / 水性水泥漆"
   },
   {
     "id": "3e161a93e442",
@@ -10764,7 +11427,10 @@
     "department": "台南市政府環境保護局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 清麻油"
   },
   {
     "id": "08e6c26feabe",
@@ -10775,7 +11441,10 @@
     "department": "台南市政府環境保護局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 清麻油"
   },
   {
     "id": "3fe4176192b3",
@@ -11290,7 +11959,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "95846f2a5fc5",
@@ -11301,7 +11973,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "7e6e2bf204ef",
@@ -11312,7 +11987,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "ce9930d26f16",
@@ -11323,7 +12001,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "aa5a455b3e17",
@@ -11334,7 +12015,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "352ff072d17d",
@@ -11345,7 +12029,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "9236f727cdc0",
@@ -11356,7 +12043,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "24f5a6920640",
@@ -11493,7 +12183,10 @@
     "department": "環境部",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "304a38d887d0",
@@ -11504,7 +12197,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "39f028f3e3e5",
@@ -11635,7 +12331,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "31dea578c017",
@@ -11646,7 +12345,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "fdf8292e10db",
@@ -11657,7 +12359,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "512a1a69dcd8",
@@ -11668,7 +12373,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "567d344f4bdc",
@@ -11679,7 +12387,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "3a16e708464a",
@@ -11690,7 +12401,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "0d8bb8ce696e",
@@ -11701,7 +12415,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "2dc996681669",
@@ -11712,7 +12429,10 @@
     "department": "環境部、台灣菸酒股份有限公司善化啤酒廠、中華航空公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 啤酒"
   },
   {
     "id": "d2d6f31ed726",
@@ -11863,7 +12583,10 @@
     "department": "台南市政府環境保護局、成大酒廠股份有限公司",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "飲品",
+    "sub_category": "酒類 / 高粱酒"
   },
   {
     "id": "91484f32c3e0",
@@ -11888,7 +12611,10 @@
     "department": "台南市政府環境保護局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 黑麻油"
   },
   {
     "id": "1e69ece56355",
@@ -11899,7 +12625,10 @@
     "department": "台南市政府環境保護局",
     "announcement_year": "2016",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "食用油脂",
+    "sub_category": "植物性食用油 / 黑麻油"
   },
   {
     "id": "3d1cd1cdb443",
@@ -11924,7 +12653,10 @@
     "department": "環境部",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "建材",
+    "sub_category": "塑膠製品 / 塑膠管"
   },
   {
     "id": "6ebaa02040e6",
@@ -12159,7 +12891,10 @@
     "department": "經濟部工業局「103年製造業產品碳足跡輔導與推廣計畫」",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "建材",
+    "sub_category": "板材 / 中密度纖維板MDF"
   },
   {
     "id": "b43020e6610b",
@@ -13010,7 +13745,10 @@
     "department": "經濟部工業局「103年製造業產品碳足跡輔導與推廣計畫」",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學肥料 ＆ 農藥",
+    "sub_category": "單一肥料 / 尿素"
   },
   {
     "id": "6e89062b688a",
@@ -13175,7 +13913,10 @@
     "department": "經濟部工業局「103年製造業產品碳足跡輔導與推廣計畫」",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學肥料 ＆ 農藥",
+    "sub_category": "單一肥料 / 氯化鉀"
   },
   {
     "id": "9ae3c7e052a2",
@@ -13830,7 +14571,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "醬油"
   },
   {
     "id": "40117aaef3a0",
@@ -13841,7 +14585,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "醬油"
   },
   {
     "id": "737a78ae5a79",
@@ -13852,7 +14599,10 @@
     "department": "衛生福利部食品藥物管理署",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "醬油及調味品",
+    "sub_category": "醬油"
   },
   {
     "id": "df81ed6d8b24",
@@ -14070,7 +14820,10 @@
     "department": "環境部",
     "announcement_year": "2015",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "蔬果類及其加工品",
+    "sub_category": "蔬果 / 根莖葉類"
   },
   {
     "id": "dbafff5d8dda",
@@ -14207,7 +14960,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酯類"
   },
   {
     "id": "93d8f926ab05",
@@ -14232,7 +14988,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 胺類"
   },
   {
     "id": "e4461208bcca",
@@ -14271,7 +15030,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "文化用紙 / 印刷書寫用紙"
   },
   {
     "id": "f9248e500e04",
@@ -14324,7 +15086,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "文化用紙 / 印刷書寫用紙"
   },
   {
     "id": "06be793d58f1",
@@ -14335,7 +15100,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "染顏料",
+    "sub_category": "染顏料 / 有機顏料"
   },
   {
     "id": "82ec0ea113b5",
@@ -14444,7 +15212,10 @@
     "department": "南部科學工業園區管局台南園區資源再生中心",
     "announcement_year": "2014",
     "scope3_iso": "類別4.4、5.3",
-    "scope3_ghg": "類別5、10、12"
+    "scope3_ghg": "類別5、10、12",
+    "major_category": "服務類",
+    "category": "廢棄物處理服務",
+    "sub_category": "一般廢棄物清除處理 / 廢棄物固化處理"
   },
   {
     "id": "65c0b923c3d4",
@@ -14455,7 +15226,10 @@
     "department": "南部科學工業園區管局台南園區資源再生中心",
     "announcement_year": "2014",
     "scope3_iso": "類別4.4、5.3",
-    "scope3_ghg": "類別5、10、12"
+    "scope3_ghg": "類別5、10、12",
+    "major_category": "服務類",
+    "category": "廢棄物處理服務",
+    "sub_category": "一般廢棄物清除處理 / 一般廢棄物掩埋處理"
   },
   {
     "id": "3571afd3f697",
@@ -14494,7 +15268,10 @@
     "department": "南部科學工業園區管局台南園區資源再生中心",
     "announcement_year": "2014",
     "scope3_iso": "類別4.4、5.3",
-    "scope3_ghg": "類別5、10、12"
+    "scope3_ghg": "類別5、10、12",
+    "major_category": "服務類",
+    "category": "廢棄物處理服務",
+    "sub_category": "一般廢棄物清除處理 / 廢棄物物化處理"
   },
   {
     "id": "6dddc93a0df3",
@@ -14575,7 +15352,10 @@
     "department": "交通部運輸研究所",
     "announcement_year": "2014",
     "scope3_iso": "類別3.3、3.4、3.5",
-    "scope3_ghg": "類別6、7"
+    "scope3_ghg": "類別6、7",
+    "major_category": "服務類",
+    "category": "運輸服務",
+    "sub_category": "公路運輸 / 機車"
   },
   {
     "id": "c9062c37a861",
@@ -14712,7 +15492,10 @@
     "department": "交通部運輸研究所",
     "announcement_year": "2014",
     "scope3_iso": "類別3.3、3.4、3.5",
-    "scope3_ghg": "類別6、7"
+    "scope3_ghg": "類別6、7",
+    "major_category": "服務類",
+    "category": "運輸服務",
+    "sub_category": "公路運輸 / 小客車"
   },
   {
     "id": "6be2c4e0499a",
@@ -15003,7 +15786,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "紙漿 / 再生/回收紙漿"
   },
   {
     "id": "94f04edcbfbd",
@@ -15056,7 +15842,10 @@
     "department": "交通部運輸研究所",
     "announcement_year": "2014",
     "scope3_iso": "類別3.3、3.4、3.5",
-    "scope3_ghg": "類別6、7"
+    "scope3_ghg": "類別6、7",
+    "major_category": "服務類",
+    "category": "運輸服務",
+    "sub_category": "公路運輸 / 小客車"
   },
   {
     "id": "8997da01b75d",
@@ -15221,7 +16010,10 @@
     "department": "環境部",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "紙",
+    "sub_category": "紙漿 / 再生/回收紙漿"
   },
   {
     "id": "d599d9fdae10",
@@ -15330,7 +16122,10 @@
     "department": "行政院農業委員會漁業署",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "水產品及其加工品",
+    "sub_category": "水產品加工類 / 冷凍製水產"
   },
   {
     "id": "9d43508b21d8",
@@ -15341,7 +16136,10 @@
     "department": "行政院農業委員會漁業署",
     "announcement_year": "2014",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "食品類",
+    "category": "水產品及其加工品",
+    "sub_category": "水產品加工類 / 冷凍製水產"
   },
   {
     "id": "7132c95310f3",
@@ -15380,7 +16178,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 酮類"
   },
   {
     "id": "c4aa03cc5449",
@@ -15391,7 +16192,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "不銹鋼 / 鋼胚"
   },
   {
     "id": "584996b6d7f4",
@@ -15416,7 +16220,10 @@
     "department": "環境部",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "不銹鋼 / 鋼胚"
   },
   {
     "id": "f6066c8d8ce1",
@@ -15441,7 +16248,10 @@
     "department": "中國鋼鐵股份有限公司",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "碳鋼 / 冷軋鋼捲"
   },
   {
     "id": "d88a2a3970cd",
@@ -15480,7 +16290,10 @@
     "department": "經濟部工業局",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1",
-    "scope3_ghg": "類別1"
+    "scope3_ghg": "類別1",
+    "major_category": "材料類",
+    "category": "化學品或氣體等",
+    "sub_category": "有機化合物 / 芳香烴"
   },
   {
     "id": "ece59692006b",
@@ -15505,7 +16318,10 @@
     "department": "中國鋼鐵股份有限公司",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "碳鋼 / 冷軋鋼捲"
   },
   {
     "id": "012941eeba82",
@@ -15516,7 +16332,10 @@
     "department": "中國鋼鐵股份有限公司",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "碳鋼 / 冷軋鋼捲"
   },
   {
     "id": "742c21195ed1",
@@ -15541,7 +16360,10 @@
     "department": "環境部",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "合金鋼 / 鋼胚"
   },
   {
     "id": "fa766a8a3a10",
@@ -15902,7 +16724,10 @@
     "department": "環境部",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "碳鋼 / 冷軋鋼捲"
   },
   {
     "id": "e71f4d818341",
@@ -16218,6 +17043,9 @@
     "department": "中國鋼鐵股份有限公司",
     "announcement_year": "2013",
     "scope3_iso": "類別4.1、4.3",
-    "scope3_ghg": "類別1、2"
+    "scope3_ghg": "類別1、2",
+    "major_category": "材料類",
+    "category": "金屬",
+    "sub_category": "碳鋼 / 冷軋鋼捲"
   }
 ]

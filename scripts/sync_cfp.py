@@ -250,10 +250,12 @@ def merge_existing_factors(
     old_items: list[dict[str, Any]],
     new_items: list[dict[str, Any]],
 ) -> list[dict[str, Any]]:
-    """保留既有 CFP_P_02 係數之分類欄位（major_category / category / sub_category）。"""
+    """保留既有 CFP_P_02 係數之分類欄位（major_category / category / sub_category）及官網搶先收錄項目。"""
     category_keys = ("major_category", "category", "sub_category")
+    norm_name = lambda s: re.sub(r"[\s\(\)（）]", "", str(s or "")).lower()
     by_id: dict[str, dict[str, Any]] = {item["id"]: item for item in old_items if item.get("id")}
     by_sig: dict[tuple[str, str, str, str], dict[str, Any]] = {}
+    by_norm_name: dict[str, dict[str, Any]] = {}
     for item in old_items:
         sig = (
             item.get("name", ""),
@@ -263,8 +265,10 @@ def merge_existing_factors(
         )
         if any(item.get(k) for k in category_keys):
             by_sig.setdefault(sig, item)
+            by_norm_name.setdefault(norm_name(item.get("name", "")), item)
 
     merged: list[dict[str, Any]] = []
+    seen_norm_names: set[str] = set()
     for item in new_items:
         sig = (
             item.get("name", ""),
@@ -272,7 +276,9 @@ def merge_existing_factors(
             item.get("department", ""),
             item.get("announcement_year", ""),
         )
-        prev = by_id.get(item["id"]) or by_sig.get(sig)
+        nk = norm_name(item.get("name", ""))
+        seen_norm_names.add(nk)
+        prev = by_id.get(item["id"]) or by_sig.get(sig) or by_norm_name.get(nk)
         if prev:
             updated = dict(item)
             for key in category_keys:
@@ -281,6 +287,12 @@ def merge_existing_factors(
             merged.append(updated)
         else:
             merged.append(item)
+
+    # 保留官網搶先收錄（source == "cfp_web"）且 API 尚未同步的項目
+    for item in old_items:
+        if item.get("source") == "cfp_web" and norm_name(item.get("name", "")) not in seen_norm_names:
+            merged.append(dict(item))
+            seen_norm_names.add(norm_name(item.get("name", "")))
     return merged
 
 
